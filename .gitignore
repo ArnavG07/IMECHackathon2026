@@ -8,3 +8,7 @@ outputs/
 .env
 graphify-out/
 IMECHackathon2026Main/
+# Mentors' code bundle (unzipped) and its zip: ~18 GB, never commit
+IMECHackathon2026/
+IMECHackathon2026.zip
+*.zip
